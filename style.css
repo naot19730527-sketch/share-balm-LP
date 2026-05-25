@@ -1,0 +1,126 @@
+:root {
+  --bg: #f7f2e8;
+  --paper: #fffaf2;
+  --text: #4e443c;
+  --accent: #9b7e5c;
+  --accent-dark: #7f6649;
+  --line: #e4d7c7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.hero {
+  padding: 64px 20px 40px;
+  text-align: center;
+  background: linear-gradient(180deg, #f3e8d8 0%, var(--bg) 100%);
+}
+
+.brand {
+  margin: 0;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+}
+
+h1 {
+  margin: 10px 0 16px;
+  font-size: clamp(1.8rem, 7vw, 2.5rem);
+  line-height: 1.25;
+}
+
+.lead {
+  margin: 0 0 24px;
+  font-size: 1rem;
+}
+
+.section {
+  width: min(960px, 92vw);
+  margin: 18px auto;
+  padding: 28px 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.cards {
+  display: grid;
+  gap: 12px;
+}
+
+.card,
+.box {
+  padding: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+  background: var(--accent-dark);
+}
+
+.note,
+.small {
+  font-size: 0.82rem;
+  color: #736558;
+}
+
+footer {
+  text-align: center;
+  padding: 34px 16px 40px;
+}
+
+@media (min-width: 720px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid.two-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .order .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
