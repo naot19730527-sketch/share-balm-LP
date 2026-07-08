@@ -2,13 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Repository Status
+## リポジトリの現状
 
-This repository (`share-balm-LP`) is currently empty — it contains no source code, build configuration, or documentation yet. Based on its name, it is intended to host a landing page (LP) for "Share Balm".
+このリポジトリ（`share-balm-LP`）は現在空の状態です。ソースコード、ビルド設定、ドキュメントはまだ存在しません。リポジトリ名から、「Share Balm」のランディングページ（LP）をホストする予定であると推測されます。
 
-## Guidance for Future Work
+## 今後の作業に向けたガイダンス
 
-- There are no build, lint, or test commands yet. When a project scaffold is added (e.g., a static site, Vite, Next.js, or plain HTML/CSS), update this file with the actual commands.
-- When the tech stack is chosen and initial code lands, replace this section with:
-  - Commonly used commands (install, dev server, build, lint, test — including how to run a single test).
-  - A high-level description of the site structure and any conventions adopted.
+- ビルド、リント、テストのコマンドはまだ存在しません。プロジェクトの雛形（静的サイト、Vite、Next.js、素のHTML/CSSなど）が追加されたら、実際のコマンドでこのファイルを更新してください。
+- 技術スタックが決まり最初のコードが追加されたら、このセクションを以下の内容に置き換えてください：
+  - よく使うコマンド（インストール、開発サーバー、ビルド、リント、テスト — 単一テストの実行方法を含む）
+  - サイト構成の概要と、採用した規約の説明
